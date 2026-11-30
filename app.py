@@ -141,7 +141,6 @@ CLINICAL_CSS = """
         max-width: 1360px;
     }
 
-    /* Full text without ellipsis regardless of length or width */
     div[data-testid="stMetric"] {
         background-color: #FFFFFF !important;
         border: 1px solid #D9E2EC !important;
@@ -255,15 +254,6 @@ CLINICAL_CSS = """
         color: #FFFFFF !important;
     }
 
-    /* Chart card container with dedicated header & clear modebar */
-    .chart-card {
-        background-color: #FFFFFF !important;
-        border: 1px solid #D9E2EC !important;
-        border-radius: 10px;
-        padding: 0.85rem 0.95rem 0.35rem 0.95rem;
-        box-shadow: 0 1px 3px rgba(16, 42, 67, 0.05);
-        margin-bottom: 0.75rem;
-    }
     .chart-title {
         color: #102A43 !important;
         font-size: 0.98rem !important;
