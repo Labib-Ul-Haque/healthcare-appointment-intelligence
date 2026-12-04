@@ -2,6 +2,8 @@
 
 An interactive **Healthcare Appointment Intelligence System** built with **Streamlit**, **Pandas**, **Scikit-learn**, **Plotly**, and **SQLite** to analyze clinic attendance, diagnose booking lead-time bottlenecks, and prioritize patient outreach using machine learning no-show risk scoring.
 
+App Link: https://healthcare-appointment-intelligence-luh.streamlit.app/
+
 ## Key Features
 
 - **Light Clinical UI & Cohort Filtering:** Filter appointments dynamically by specialty department, patient age group, reminder channel, visit outcome, and appointment date window.
